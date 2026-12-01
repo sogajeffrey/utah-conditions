@@ -114,7 +114,7 @@ npx wrangler deploy        # uploads the Worker + the page
 ```
 
 First deploy gives you a `*.workers.dev` URL, e.g.
-`https://jeffventures-utah.<your-subdomain>.workers.dev`. Open it and check
+`https://utah-conditions.<your-subdomain>.workers.dev`. Open it and check
 that the page loads and `/api/conditions` returns JSON
 (`https://<that-url>/api/conditions`).
 
@@ -122,11 +122,11 @@ that the page loads and `/api/conditions` returns JSON
 
 In the Cloudflare dashboard:
 
-1. **Workers & Pages** → click **jeffventures-utah** → **Settings** →
+1. **Workers & Pages** → click **utah-conditions** → **Settings** →
    **Domains** → **Add custom domain** → enter `utah.jeffventures.org` →
    **Add domain**. Cloudflare creates the DNS record for you.
 2. (Alternative: add a `CNAME` in **DNS → Records**: name `utah`, target
-   `jeffventures-utah.<your-subdomain>.workers.dev`, proxied/on.)
+   `utah-conditions.<your-subdomain>.workers.dev`, proxied/on.)
 
 Wait a minute for DNS, then open https://utah.jeffventures.org. The lock
 icon should show a valid certificate — Cloudflare issues it automatically.
