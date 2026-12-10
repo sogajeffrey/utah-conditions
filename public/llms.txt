@@ -1,0 +1,30 @@
+# Utah Conditions — utah.jeffventures.org
+
+> Live Utah ski conditions: canyon road status, resort lift status, and the snow forecast for the Wasatch and beyond — at a glance, before you drive up the canyons.
+
+## What this site is
+
+A single-page dashboard for Utah skiing. Data refreshes every 10 minutes (road data cached 5 minutes on the server). It covers 11 resorts: Alta, Snowbird, Brighton, Solitude, Deer Valley, Snowbasin, Park City, Powder Mountain, Beaver Mountain, Sundance, and Cherry Peak.
+
+## Sections
+
+- **Roads to Utah resorts** — Live UDOT Cottonwood Canyons updates for SR-210 (Little Cottonwood, to Alta & Snowbird) and SR-190 (Big Cottonwood, to Solitude & Brighton), plus links to UDOT Traffic for I-80, US-40, SR-224, I-15, SR-39, US-89, and SR-92. Includes traction-law notes for the Cottonwood Canyons.
+- **Resorts** — Lift status where available, resort-reported snow (base depth, new snow, season total), and a pass filter for Ikon, Epic, Indy, and Independent resorts. Ikon: Alta, Snowbird, Brighton, Solitude, Deer Valley, Snowbasin. Epic: Park City. Indy: Beaver Mountain, Cherry Peak. Independent: Powder Mountain, Sundance.
+- **Weather & snow forecast** — Today + next 6 days per area (Little Cottonwood Canyon, Big Cottonwood Canyon, Park City, Ogden Valley, Logan, Sundance): snowfall in inches, temperatures in °F, wind in mph, snow level, and day/night snow split. Headline snowfall from the National Weather Service; model range from Open-Meteo.
+
+## Sources
+
+UDOT Cottonwood Canyons feed and UDOT Traffic; lift status direct from the resorts; resort-reported snow; National Weather Service and Open-Meteo forecasts; pass affiliations verified against the official Ikon, Epic, and Indy Pass rosters.
+
+## Related JeffVentures sites
+
+- [JeffVentures](https://jeffventures.org): Home
+- [Tahoe Conditions](https://tahoe.jeffventures.org): Tahoe ski conditions
+- [Colorado Conditions](https://colorado.jeffventures.org): Colorado ski conditions
+- [Canada Conditions](https://canada.jeffventures.org): Canada ski conditions
+- [Japan Conditions](https://japan.jeffventures.org): Japan ski conditions
+- [Ice Coast Conditions](https://icecoast.jeffventures.org): Ice Coast ski conditions
+- [JeffVentures Videos](https://videos.jeffventures.org): Travel and ski videos
+- [JeffEats](https://jeffeats.jeffventures.org): Food reviews and picks
+- [Shows](https://shows.jeffventures.org): Shows
+- [Parks](https://parks.jeffventures.org): Theme parks
