@@ -233,3 +233,7 @@ call per resource per conditions request fits easily.
 - **`wrangler deploy` fails on the assets binding**: make sure your wrangler
   is recent (`npx wrangler --version`, want 3.x+). `npm i -g wrangler` to
   upgrade.
+
+## Support
+
+[☕ Buy me a coffee](https://buymeacoffee.com/jeffventures)
